@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" rx="9" fill="#3B6E8F"/>
-  <circle cx="10" cy="10.5" r="2.2" fill="#fff"/>
-  <rect x="15" y="8.8" width="8" height="3.4" rx="1.7" fill="#fff"/>
-  <circle cx="10" cy="16" r="2.2" fill="#fff" opacity=".7"/>
-  <rect x="15" y="14.3" width="6" height="3.4" rx="1.7" fill="#fff" opacity=".7"/>
-  <circle cx="10" cy="21.5" r="2.2" fill="#fff" opacity=".45"/>
-  <rect x="15" y="19.8" width="9" height="3.4" rx="1.7" fill="#fff" opacity=".45"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="32" height="32" role="img">
+  <title>Sacellum</title>
+  <rect width="512" height="512" rx="118.15" fill="#1F1B2E"/>
+  <g transform="translate(67.328 67.328) scale(2.35840)">
+    <path d="M24 148 V68 L136 44 V148 Z" fill="#7C5CD6" stroke="#7C5CD6" stroke-width="10" stroke-linejoin="round"/>
+    <rect x="50" y="74" width="60" height="64" rx="12" fill="#34206F"/>
+    <path d="M65 86 H95 V132 L80 120 L65 132 Z" fill="#F6EFE6" stroke="#F6EFE6" stroke-width="3" stroke-linejoin="round"/>
+  </g>
 </svg>
