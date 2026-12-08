@@ -1,0 +1,1 @@
+import{i as e,n as t,r as n,t as r}from"./accordion.N9SAgdPp.js";import{t as i}from"./jsx-runtime.vjT5yXKw.js";var a=i();function o({items:i}){return(0,a.jsx)(r,{type:`single`,collapsible:!0,className:`mt-10 border-t border-border`,children:i.map((r,i)=>(0,a.jsxs)(n,{value:`faq-${i}`,children:[(0,a.jsx)(e,{children:r.q}),(0,a.jsx)(t,{children:r.a})]},r.q))})}export{o as default};
